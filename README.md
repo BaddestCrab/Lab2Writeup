@@ -41,7 +41,7 @@ TTL is a setting that tells the DNS how long they should cache bfore asking the 
 - The DNS registrar tool is new this year. What did you like about it? What could we do to improve it? (Any answer gets full credit.)  
 I really liked the tool it helped the assignment go alot more smoother and simpler.
 
-- How would you incorporate  bash scripts in your future? 
+- How would you incorporate bash scripts in your future? 
 I would use them more often to setup servers and to run automated portions of my code.
 
 ## Lessons Learned:
@@ -56,3 +56,6 @@ The biggest lesson I learned was how much java script can manipulate our website
 ## References:
 lucid.app  
 dns.itc210.net
+tuxpenguin.itc210.net
+academy.instructure.com
+
