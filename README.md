@@ -55,7 +55,8 @@ The biggest lesson I learned was how much java script can manipulate our website
 
 ## References:
 lucid.app  
-dns.itc210.net
-tuxpenguin.itc210.net
+dns.itc210.net  
+tuxpenguin.itc210.net  
 academy.instructure.com
+
 
